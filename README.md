@@ -36,4 +36,4 @@ Building **AI applications, full-stack products, and experimental projects.**
 
 - **Portfolio** · [manthan-portfolio](https://manthan-portfolio-alpha.vercel.app)
 - **LinkedIn** · [Manthan Rajput](https://www.linkedin.com/in/manthanrajput)
-- **Instagram** · [@manthann.rajput](https://instagram.com/manthann.rajput)
+- **Instagram** · [@manthann.rajput](https://instagram.com/yktv.manthann)
