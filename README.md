@@ -4,19 +4,27 @@
 
 <table>
   <tr>
-    <td align="center" width="60">
-      <img src="https://img.shields.io/badge/%E3%83%9E-111111?style=flat-square&labelColor=111111" /><br>
-      <img src="https://img.shields.io/badge/%E3%83%B3-111111?style=flat-square&labelColor=111111" /><br>
-      <img src="https://img.shields.io/badge/%E3%82%BF-111111?style=flat-square&labelColor=111111" /><br>
-      <img src="https://img.shields.io/badge/%E3%83%B3-C83228?style=flat-square&labelColor=C83228" />
+    <td align="center" width="52">
+      <b>マ<br>ン<br>タ<br>ン</b><br><br>🔴
     </td>
-    <td align="center" width="540">
+    <td align="center" width="480">
       <br>
       <h3>MANTHAN RAJPUT</h3>
-      <img src="https://img.shields.io/badge/AI%20ENGINEER-111111?style=flat-square" />
-      <img src="https://img.shields.io/badge/%E7%AC%AC%E4%BA%94%E5%B8%AB%E5%9B%A3-fifthdivisionghost-C83228?style=flat-square&labelColor=181818" />
-      <img src="https://img.shields.io/badge/%E7%A7%98%E5%AF%86%E3%81%AE%E5%A4%A2-181818?style=flat-square" />
+      <code>ai engineer</code> &nbsp;·&nbsp; <code>第五師団</code> &nbsp;·&nbsp; <code>秘密の夢</code>
       <br><br>
+      <i>守破離 — learn the rules, break them, transcend.</i>
+      <br><br>
+      <a href="https://www.manthanrajput.tech">portfolio</a> &nbsp;/&nbsp;
+      <a href="https://linkedin.com/in/manthanrajput">linkedin</a> &nbsp;/&nbsp;
+      <a href="https://instagram.com/manthann.rajput">instagram</a> &nbsp;/&nbsp;
+      <a href="mailto:manthanrajput28@icloud.com">mail</a>
+      <br><br>
+    </td>
+  </tr>
+</table>
 
-```diff
-- 守破離 // learn the rules, break them, transcend.
+<br>
+
+`印`
+
+</div>
