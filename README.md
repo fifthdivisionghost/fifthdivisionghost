@@ -1,39 +1,7 @@
-<div align="center">
+> **MANTHAN RAJPUT**  
+> `AI ENGINEER`
 
-# Manthan Rajput
-
-**AI Engineering Student / Builder**
-
-</div>
-
----
-
-## Who I Am
-
-I'm a first-year **AI Engineering student** interested in building with AI and software.
-
-Currently exploring **AI engineering, LLMs, RAG, AI agents, and full-stack development.**
-
----
-
-## Technologies I Work With
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,nextjs,supabase,vercel,git,github" />
-</p>
-
----
-
-## Projects
-
-Building **AI applications, full-stack products, and experimental projects.**
-
-[View my portfolio →](https://manthan-portfolio-alpha.vercel.app)
-
----
-
-## Find Me
-
-- **Portfolio** · [manthan-portfolio](https://www.manthanrajput.tech)
-- **LinkedIn** · [Manthan Rajput](https://www.linkedin.com/in/manthanrajput)
-- **Instagram** · [@manthann.rajput](https://instagram.com/yktv.manthann)
+`01` [site](https://www.manthanrajput.tech)  
+`02` [linkedin](https://linkedin.com/in/manthanrajput)  
+`03` [instagram](https://instagram.com/manthann.rajput)  
+`04` [mail](mailto:manthanrajput28@icloud.com)
